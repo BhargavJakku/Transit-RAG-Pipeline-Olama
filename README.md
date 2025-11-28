@@ -26,9 +26,9 @@ pip install -r requirements.txt
 
 ```
 ### Planned Enhancements
--PDF parsing and ingestion
--FastAPI REST endpoint for deployment
--Web-based chat interface
--Support for larger embedding models
--Evaluation suite for RAG retrieval accuracy
--Docker container for reproducible deployment
+- PDF parsing and ingestion
+- FastAPI REST endpoint for deployment
+- Web-based chat interface
+- Support for larger embedding models
+- Evaluation suite for RAG retrieval accuracy
+- Docker container for reproducible deployment
