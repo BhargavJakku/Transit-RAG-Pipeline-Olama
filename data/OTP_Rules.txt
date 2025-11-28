@@ -1,0 +1,8 @@
+On-Time Performance Policy:
+1. A bus is considered on time if it departs between 0 and 5 minutes after the scheduled departure time.
+2. Early departures are not allowed under any circumstances.
+3. If a bus is delayed by more than 15 minutes, dispatch must be notified.
+4. Operators must log all delays in the onboard system.
+5. Passengers missing connections due to delays must be assisted with the next available service.
+6. Service supervisors may adjust schedules during traffic or weather events.
+7. The agency targets a system-wide OTP of 85% or higher.
