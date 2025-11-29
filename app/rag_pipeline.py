@@ -1,6 +1,6 @@
 import os
-from app.retriver import Retriver
-from app.llama import LocalLlama
+from retriver import Retriver
+from llama import LocalLlama
 
 class RAGPipeline:
     def __init__(self):

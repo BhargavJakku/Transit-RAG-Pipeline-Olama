@@ -4,7 +4,7 @@ import subprocess
 class LocalLlama:
     """Calling Local LLaMA models via command line interface."""
 
-    def __init__(self,model = "llama3.3"):
+    def __init__(self,model = "llama3.1"):
         self.model = model
         print(f"Local LLaMA model '{self.model}' is ready.")
 
